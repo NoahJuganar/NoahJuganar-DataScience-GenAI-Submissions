@@ -48,6 +48,12 @@ This repository contains my Python notebooks, data analysis exercises, and assig
 | [7.X: Illustrated Self-Attention (Optional)](./Week_7/7_X_illustrated_self_attention_.ipynb) | Exploring query, key and value representations, attention scores, softmax, and weighted outputs through visual explanations and PyTorch/TensorFlow examples. |
 | [Seminar 7: Salary Exploratory Data Analysis](./Week_7/7_01_Exploratory_Data_Analysis_Salary_Student.ipynb) | Exploring 16,534 salary records with pandas: data structure, missing values, duplicates, descriptive statistics, salary by experience, scatter plots, distributions, pairwise relationships, and basic data preparation. |
 
+## Week 8: Transformers and Fine-Tuning
+
+| Notebook | Topics covered |
+| --- | --- |
+| [8.01: Transformer Backbone and Fine-Tuning](./Week_8/8_01_Transformer_Backbone_and_Finetuning.ipynb) | IMDB sentiment classification with pretrained BERT, tokenisation, padding and truncation, a frozen transformer backbone with a custom classification head, and an introduction to end-to-end fine-tuning using PyTorch and Hugging Face. |
+
 ## License
 
 This repository is licensed under the MIT License.
